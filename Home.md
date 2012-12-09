@@ -1,4 +1,4 @@
-# CheerLights API
+## CheerLights API
 
 CheerLights uses the [TweetControl App](http://community.thingspeak.com/documentation/apps/tweetcontrol/) from [ThingSpeak](https://www.thingspeak.com/) to listen to Twitter for the keyword "cheerlights" in real-time. When a tweet matches, TweetControl updates the CheerLights ThingSpeak Channel with the last command received.
 
