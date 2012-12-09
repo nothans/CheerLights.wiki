@@ -2,14 +2,14 @@ CheerLights uses the [TweetControl App](http://community.thingspeak.com/document
 
 # CheerLights Last Command Received
 
-(http://api.thingspeak.com/channels/1417/field/1/last.json)
-(http://api.thingspeak.com/channels/1417/field/1/last.xml)
-(http://api.thingspeak.com/channels/1417/field/1/last.txt)
+* http://api.thingspeak.com/channels/1417/field/1/last.json
+* http://api.thingspeak.com/channels/1417/field/1/last.xml
+* http://api.thingspeak.com/channels/1417/field/1/last.txt
 
 You would use "last.txt" if you didn't want to parse JSON or XML on your controller.
 
 # Full CheerLights ThingSpeak Channel Feed
 
-(http://api.thingspeak.com/channels/1417/feed.json)
-(http://api.thingspeak.com/channels/1417/feed.xml)
-(http://api.thingspeak.com/channels/1417/feed.csv)
+* http://api.thingspeak.com/channels/1417/feed.json
+* http://api.thingspeak.com/channels/1417/feed.xml
+* http://api.thingspeak.com/channels/1417/feed.csv
