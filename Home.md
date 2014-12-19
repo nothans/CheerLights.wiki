@@ -1,6 +1,6 @@
 ## Introduction
 
-[CheerLights](http://cheerlights.com) is an [ioBridge Labs](http://iobridge.com/labs) project that allows people's lights all across the world to synchronize, stay linked based on social networking trends. This is a way to connect physical things with social networking experiences and spread cheer at the same time. We are all connected.
+[CheerLights](http://cheerlights.com) is a project created by [Hans Scharler](http://nothans.com) that allows people's lights all across the world to synchronize to one color set by Twitter. This is a way to connect physical things with social networking experiences and spread cheer at the same time. We are all connected.
 
 ## CheerLights API
 
@@ -35,10 +35,11 @@ CheerLight Colors and Commands:
 * blue
 * cyan
 * white
-* warmwhite
+* warmwhite / oldlace
 * purple
 * magenta
 * yellow
 * orange
+* pink
 
 Check the previous tweets on [Twitter Search](https://twitter.com/search/realtime?q=cheerlights).
